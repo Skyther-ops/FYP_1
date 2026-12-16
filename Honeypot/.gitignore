@@ -1,0 +1,4 @@
+honeypot_host_key
+__pycache__/
+honeypot_logs.json.tmp
+honeypot_logs.json.corrupt-*
