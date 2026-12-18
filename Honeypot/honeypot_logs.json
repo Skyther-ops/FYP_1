@@ -54,5 +54,89 @@
     "source_port": 54068,
     "payload_hex": "",
     "payload_text": ""
+  },
+  {
+    "timestamp": "2026-12-16T23:38:52.159776Z",
+    "service": "http",
+    "event": "page_request",
+    "source_ip": "127.0.0.1",
+    "source_port": 37888,
+    "summary": "GET '/'",
+    "method": "GET",
+    "path": "/",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.137.0 Chrome/148.0.7778.280 Electron/42.10.0 Safari/537.36",
+    "headers": {
+      "Host": "127.0.0.1:8080",
+      "Connection": "keep-alive",
+      "Upgrade-Insecure-Requests": "1",
+      "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.137.0 Chrome/148.0.7778.280 Electron/42.10.0 Safari/537.36",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "Sec-Fetch-Site": "none",
+      "Sec-Fetch-Mode": "navigate",
+      "Sec-Fetch-User": "?1",
+      "Sec-Fetch-Dest": "document",
+      "Accept-Encoding": "gzip, deflate, br, zstd",
+      "Accept-Language": "en-US"
+    }
+  },
+  {
+    "timestamp": "2026-12-16T23:38:52.423792Z",
+    "service": "http",
+    "event": "page_request",
+    "source_ip": "127.0.0.1",
+    "source_port": 37904,
+    "summary": "GET '/favicon.ico'",
+    "method": "GET",
+    "path": "/favicon.ico",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.137.0 Chrome/148.0.7778.280 Electron/42.10.0 Safari/537.36",
+    "headers": {
+      "Host": "127.0.0.1:8080",
+      "Connection": "keep-alive",
+      "Sec-Fetch-Site": "none",
+      "Sec-Fetch-Mode": "no-cors",
+      "Sec-Fetch-Dest": "empty",
+      "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.137.0 Chrome/148.0.7778.280 Electron/42.10.0 Safari/537.36",
+      "Accept-Encoding": "gzip, deflate, br, zstd",
+      "Accept-Language": "en-US"
+    }
+  },
+  {
+    "timestamp": "2026-12-16T23:38:59.578984Z",
+    "service": "http",
+    "event": "login_attempt",
+    "source_ip": "127.0.0.1",
+    "source_port": 58828,
+    "summary": "Website login: username 'yohji8088', password 'rodeir' (refused)",
+    "username": "yohji8088",
+    "password": "rodeir",
+    "accepted": false,
+    "method": "POST",
+    "path": "/login",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.137.0 Chrome/148.0.7778.280 Electron/42.10.0 Safari/537.36",
+    "headers": {
+      "Host": "127.0.0.1:8080",
+      "Connection": "keep-alive",
+      "Content-Length": "34",
+      "Cache-Control": "max-age=0",
+      "Upgrade-Insecure-Requests": "1",
+      "Content-Type": "application/x-www-form-urlencoded",
+      "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.137.0 Chrome/148.0.7778.280 Electron/42.10.0 Safari/537.36",
+      "Origin": "http://127.0.0.1:8080",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "Sec-Fetch-Site": "same-origin",
+      "Sec-Fetch-Mode": "navigate",
+      "Sec-Fetch-User": "?1",
+      "Sec-Fetch-Dest": "document",
+      "Referer": "http://127.0.0.1:8080/",
+      "Accept-Encoding": "gzip, deflate, br, zstd",
+      "Accept-Language": "en-US"
+    },
+    "body_length": 34,
+    "fields": {
+      "username": "yohji8088",
+      "password": "rodeir"
+    },
+    "payload_hex": "757365726e616d653d796f686a69383038382670617373776f72643d726f64656972",
+    "payload_text": "username=yohji8088&password=rodeir"
   }
 ]
